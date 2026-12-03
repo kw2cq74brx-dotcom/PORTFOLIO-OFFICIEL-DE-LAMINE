@@ -113,6 +113,27 @@
   justify-content: center;
 }
 
+/* =========================================================
+   Page d'erreur 404 (reprend la mise en page du hero)
+   ========================================================= */
+.p-404__code {
+  color: var(--accent);
+  letter-spacing: 0.2em;
+}
+.p-404__links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  opacity: 0.8;
+}
+.p-404__links ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 24px;
+}
+
 /* Squelettes daisyUI (« skeleton ») aux couleurs glacées du portfolio */
 .c-skel-host {
   position: relative;

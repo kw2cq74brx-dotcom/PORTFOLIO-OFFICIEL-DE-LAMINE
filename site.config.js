@@ -11,6 +11,16 @@ export default {
   city: 'Paris, France',
   year: new Date().getFullYear(),
 
+  // Référencement (SEO)
+  // Adresse officielle du site, sans « / » final : sert aux liens canoniques, au sitemap et aux
+  // aperçus de partage. La copie sur GitHub Pages renvoie vers celle-ci pour éviter le contenu en double.
+  siteUrl: 'https://portfolio-officiel-de-lamine.vercel.app',
+  // Date de création du site = tout premier déploiement (GitHub Pages, 1er nov. 2026 à 21 h 39) (AAAA-MM-JJ)
+  launchDate: '2026-11-01',
+  ogImage: 'images/og-image.jpg', // image d'aperçu 1200 × 630 (LinkedIn, WhatsApp, Google…)
+  // Code « balise HTML » donné par Google Search Console (contenu de l'attribut content), vide sinon
+  googleSiteVerification: '',
+
   email: 'bayelamine.gueye19@gmail.com',
   phone: '07 59 06 20 43',
   phoneLink: '+33759062043', // format international, sans espaces, pour le lien tel:

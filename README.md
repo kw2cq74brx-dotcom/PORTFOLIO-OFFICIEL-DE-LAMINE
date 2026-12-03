@@ -22,8 +22,26 @@ npm run preview   # tester la version de production
 | Captures des projets | `public/images/projets/` (garder les mêmes noms ou modifier les `<img>`) |
 | Textes des pages | les fichiers `.html` à la racine |
 | En-tête / menu / pied de page | `partials/` (communs à toutes les pages) |
+| Adresse du site, date de mise en ligne, image de partage, code Google Search Console | `site.config.js` (bloc « Référencement ») |
 
 Les mentions « À COMPLÉTER » et « 20XX » signalent les informations à renseigner.
+
+## Référencement (SEO)
+
+Tout est automatique au build (`seo.plugin.js`) :
+
+- **Chaque page** reçoit un lien canonique, les balises Open Graph / X (aperçu sur LinkedIn,
+  WhatsApp…) construites à partir de son `<title>` et de sa meta description, et des données
+  structurées JSON-LD (personne, site, page, fil d'Ariane) avec dates de création et de mise à jour.
+- **`sitemap.xml`** liste les pages avec la date du dernier commit qui les modifie.
+- **`robots.txt`** autorise tous les robots et indique le sitemap.
+- **`404.html`** est servie par Vercel et GitHub Pages pour toute adresse inconnue (non indexée).
+
+Pour une nouvelle page : écrire un `<title>` et une meta description uniques, c'est tout.
+
+Pour apparaître sur Google : dans [Google Search Console](https://search.google.com/search-console),
+ajouter le site (préfixe d'URL), copier le code de la « balise HTML » dans `googleSiteVerification`,
+déployer, valider, puis soumettre `sitemap.xml` dans le menu *Sitemaps*.
 
 ## Structure
 

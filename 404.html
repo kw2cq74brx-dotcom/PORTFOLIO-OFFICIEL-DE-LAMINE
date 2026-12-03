@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <!-- Page d'erreur : Vercel et GitHub Pages la servent pour toute adresse inconnue, même dans un
+         sous-dossier (/projets/ancien-lien). Les liens du site étant relatifs, on les rattache à la
+         racine du site avant tout chargement : « / » sur Vercel, « /NOM-DU-DEPOT/ » sur GitHub Pages. -->
+    <script>
+      (function () {
+        var base = document.createElement('base');
+        var repo = location.hostname.endsWith('github.io') && location.pathname.match(/^\/[^/]+\//);
+        base.href = repo ? repo[0] : '/';
+        document.head.appendChild(base);
+      })();
+    </script>
+    <include src="partials/head.html"></include>
+    <title>Page introuvable (erreur 404) — Baye Lamine Gueye</title>
+    <meta
+      name="description"
+      content="Cette page n'existe pas ou a été déplacée. Retrouvez le portfolio de Baye Lamine Gueye, étudiant en BTS SIO option SLAM."
+    />
+  </head>
+  <body data-page="404" data-no-intro>
+    <include src="partials/header.html"></include>
+
+    <main id="contenu">
+      <section class="p-fv p-404">
+        <div class="l-wrapper p-fv__wrapper">
+          <div class="p-fv__top">
+            <p class="t-sm anton p-404__code">ERREUR 404</p>
+            <h1 class="p-fv__title p-404__title anton js-title-scale">
+              <span class="text-wrapper">PAGE INTROUVABLE</span>
+            </h1>
+            <div class="p-fv__vision">
+              <p class="t-base">
+                Ce lien ne mène nulle part : la page a peut-être été déplacée, renommée, ou l'adresse
+                contient une faute de frappe. Pas de panique, tout le reste du portfolio est là.
+              </p>
+            </div>
+            <div class="c-actions">
+              <a class="c-cta c-cta--outline anton" href="index.html">
+                <span class="text-wrapper">
+                  <span class="c-cta__label c-cta__label--default">RETOUR À L'ACCUEIL</span>
+                  <span class="c-cta__label c-cta__label--clone" aria-hidden="true">RETOUR À L'ACCUEIL</span>
+                </span>
+                <span class="c-cta__rule"></span>
+                <span class="text-wrapper">
+                  <span class="c-cta__icon c-cta__icon--default"></span>
+                  <span class="c-cta__icon c-cta__icon--clone"></span>
+                </span>
+              </a>
+              <a class="c-cta c-cta--outline anton" href="contact.html">
+                <span class="text-wrapper">
+                  <span class="c-cta__label c-cta__label--default">ME SIGNALER LE LIEN</span>
+                  <span class="c-cta__label c-cta__label--clone" aria-hidden="true">ME SIGNALER LE LIEN</span>
+                </span>
+                <span class="c-cta__rule"></span>
+                <span class="text-wrapper">
+                  <span class="c-cta__icon c-cta__icon--default"></span>
+                  <span class="c-cta__icon c-cta__icon--clone"></span>
+                </span>
+              </a>
+            </div>
+            <nav class="p-404__links" aria-label="Pages du portfolio">
+              <p class="t-sm anton">OU DIRECTEMENT :</p>
+              <ul>
+                <li><a class="t-sm anton c-slide" href="a-propos.html"><span class="text-wrapper"><span>À PROPOS</span><span aria-hidden="true">À PROPOS</span></span></a></li>
+                <li><a class="t-sm anton c-slide" href="formations.html"><span class="text-wrapper"><span>FORMATIONS</span><span aria-hidden="true">FORMATIONS</span></span></a></li>
+                <li><a class="t-sm anton c-slide" href="competences.html"><span class="text-wrapper"><span>COMPÉTENCES</span><span aria-hidden="true">COMPÉTENCES</span></span></a></li>
+                <li><a class="t-sm anton c-slide" href="experiences.html"><span class="text-wrapper"><span>EXPÉRIENCES</span><span aria-hidden="true">EXPÉRIENCES</span></span></a></li>
+                <li><a class="t-sm anton c-slide" href="projets.html"><span class="text-wrapper"><span>PROJETS</span><span aria-hidden="true">PROJETS</span></span></a></li>
+                <li><a class="t-sm anton c-slide" href="veille.html"><span class="text-wrapper"><span>VEILLE</span><span aria-hidden="true">VEILLE</span></span></a></li>
+                <li><a class="t-sm anton c-slide" href="synthese.html"><span class="text-wrapper"><span>SYNTHÈSE</span><span aria-hidden="true">SYNTHÈSE</span></span></a></li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <include src="partials/footer.html"></include>
+  </body>
+</html>

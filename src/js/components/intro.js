@@ -36,7 +36,9 @@ const pageLoaded = () =>
 
 export async function playIntro() {
   const intro = document.querySelector('.js-preloader');
-  if (!intro || prefersReducedMotion || (alreadySeen() && !isReload())) return false;
+  // Pas d'intro sur la page d'erreur : le visiteur doit trouver tout de suite son chemin
+  if (!intro || prefersReducedMotion || document.body.hasAttribute('data-no-intro')) return false;
+  if (alreadySeen() && !isReload()) return false;
   markSeen();
 
   const start = performance.now();

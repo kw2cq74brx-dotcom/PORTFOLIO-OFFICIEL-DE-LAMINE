@@ -5,6 +5,7 @@ import { defineConfig } from 'vite';
 import tailwindcss from '@tailwindcss/vite';
 import site from './site.config.js';
 import veille from './api/veille.js';
+import seo from './seo.plugin.js';
 
 const root = fileURLToPath(new URL('.', import.meta.url));
 
@@ -52,7 +53,7 @@ function localApi() {
 
 export default defineConfig({
   base: './',
-  plugins: [htmlTemplate(site), tailwindcss(), localApi()],
+  plugins: [htmlTemplate(site), seo({ site, root, pages: pages.map((page) => page.replace('.html', '')) }), tailwindcss(), localApi()],
   build: {
     rollupOptions: {
       input: Object.fromEntries(pages.map((page) => [page.replace('.html', ''), resolve(root, page)])),

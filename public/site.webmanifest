@@ -1,0 +1,16 @@
+{
+  "name": "Baye Lamine Gueye — Portfolio",
+  "short_name": "B.L. Gueye",
+  "description": "Portfolio de Baye Lamine Gueye, étudiant en BTS SIO option SLAM et développeur web full stack en devenir.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#05070d",
+  "theme_color": "#05070d",
+  "icons": [
+    { "src": "images/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "images/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "images/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
