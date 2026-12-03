@@ -1,6 +1,7 @@
 import { gsap } from '../lib/gsap.js';
 import { prefersReducedMotion, startScroll, stopScroll } from '../core/scroll.js';
 import { reveal } from '../core/pageTransition.js';
+import { hasFastWebGL } from '../core/webgl.js';
 
 // Animation d'entrée (inspirée de ascension.pegassi.be), jouée à la première visite et à chaque actualisation :
 //  1. sur le voile sombre, le sigle « BLG » en chrome 3D bascule depuis l'arrière en se retournant ;
@@ -47,16 +48,19 @@ export async function playIntro() {
   stopScroll();
   gsap.set(labels, { yPercent: 110 });
 
-  // 1. Sigle en chrome 3D (chargé à part) ; à défaut, on garde le voile et les textes
+  // 1. Sigle en chrome 3D (chargé à part) ; à défaut, on garde le voile et les textes.
+  //    Sans carte graphique, Three.js n'est même pas téléchargé : le sigle s'affiche en texte.
   let wordmark = null;
-  try {
-    const { createChromeWordmark } = await import('../webgl/chromeWordmark.js');
-    wordmark = createChromeWordmark(intro.querySelector('.js-preloader-canvas'));
-    wordmark.appear();
-  } catch (error) {
-    console.warn('Sigle 3D indisponible :', error);
-    intro.classList.add('is-fallback');
+  if (hasFastWebGL()) {
+    try {
+      const { createChromeWordmark } = await import('../webgl/chromeWordmark.js');
+      wordmark = createChromeWordmark(intro.querySelector('.js-preloader-canvas'));
+      wordmark.appear();
+    } catch (error) {
+      console.warn('Sigle 3D indisponible :', error);
+    }
   }
+  if (!wordmark) intro.classList.add('is-fallback');
 
   // 2. Les petits textes montent dans leur masque
   gsap.to(labels, { yPercent: 0, duration: 1.25, ease: 'expo.out', stagger: 0.1, delay: 0.35 });

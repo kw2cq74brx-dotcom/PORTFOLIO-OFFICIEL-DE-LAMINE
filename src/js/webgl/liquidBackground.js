@@ -1,5 +1,6 @@
 import { prefersReducedMotion } from '../core/scroll.js';
 import { lens } from '../components/lens.js';
+import { WEBGL_OPTIONS, hasFastWebGL } from '../core/webgl.js';
 
 // Fond « glace liquide » : un shader plein écran qui déforme un bruit fractal
 // (domain warping) pour imiter une surface de glace en fusion, sombre,
@@ -125,8 +126,10 @@ function compile(gl, type, source) {
 
 export function initLiquidBackground() {
   const canvas = document.querySelector('.js-liquid');
-  const gl = canvas?.getContext('webgl', { antialias: false, alpha: false });
-  if (!gl) return; // le dégradé CSS du canvas sert de repli
+  // Sans carte graphique, le shader ferait ramer la page : le dégradé CSS du canvas sert de repli
+  if (!canvas || !hasFastWebGL()) return;
+  const gl = canvas.getContext('webgl', { antialias: false, alpha: false, ...WEBGL_OPTIONS });
+  if (!gl) return;
 
   const program = gl.createProgram();
   gl.attachShader(program, compile(gl, gl.VERTEX_SHADER, vertexSource));
