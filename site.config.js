@@ -19,7 +19,7 @@ export default {
   launchDate: '2026-11-01',
   ogImage: 'images/og-image.jpg', // image d'aperçu 1200 × 630 (LinkedIn, WhatsApp, Google…)
   // Code « balise HTML » donné par Google Search Console (contenu de l'attribut content), vide sinon
-  googleSiteVerification: '',
+  googleSiteVerification: 'rgnORv0cuY6ewO4g23vM_7ojOXLiz3vnNpbWyIbkdGM',
 
   email: 'bayelamine.gueye19@gmail.com',
   phone: '07 59 06 20 43',
