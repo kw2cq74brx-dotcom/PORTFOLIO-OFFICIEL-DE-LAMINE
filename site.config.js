@@ -13,7 +13,7 @@ export default {
 
   // Référencement (SEO)
   // Adresse officielle du site, sans « / » final : sert aux liens canoniques, au sitemap et aux
-  // aperçus de partage. La copie sur GitHub Pages renvoie vers celle-ci pour éviter le contenu en double.
+  // aperçus de partage. À changer ici si le site passe sur un nom de domaine personnel.
   siteUrl: 'https://portfolio-officiel-de-lamine.vercel.app',
   // Date de création du site = tout premier déploiement (GitHub Pages, 1er nov. 2026 à 21 h 39) (AAAA-MM-JJ)
   launchDate: '2026-11-01',

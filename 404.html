@@ -1,17 +1,9 @@
 <!doctype html>
 <html lang="fr">
   <head>
-    <!-- Page d'erreur : Vercel et GitHub Pages la servent pour toute adresse inconnue, même dans un
-         sous-dossier (/projets/ancien-lien). Les liens du site étant relatifs, on les rattache à la
-         racine du site avant tout chargement : « / » sur Vercel, « /NOM-DU-DEPOT/ » sur GitHub Pages. -->
-    <script>
-      (function () {
-        var base = document.createElement('base');
-        var repo = location.hostname.endsWith('github.io') && location.pathname.match(/^\/[^/]+\//);
-        base.href = repo ? repo[0] : '/';
-        document.head.appendChild(base);
-      })();
-    </script>
+    <!-- Page d'erreur : Vercel la sert pour toute adresse inconnue, même dans un sous-dossier
+         (/projets/ancien-lien). Les liens du site étant relatifs, on les rattache à la racine. -->
+    <base href="/" />
     <include src="partials/head.html"></include>
     <title>Page introuvable (erreur 404) — Baye Lamine Gueye</title>
     <meta

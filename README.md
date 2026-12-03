@@ -35,7 +35,10 @@ Tout est automatique au build (`seo.plugin.js`) :
   structurées JSON-LD (personne, site, page, fil d'Ariane) avec dates de création et de mise à jour.
 - **`sitemap.xml`** liste les pages avec la date du dernier commit qui les modifie.
 - **`robots.txt`** autorise tous les robots et indique le sitemap.
-- **`404.html`** est servie par Vercel et GitHub Pages pour toute adresse inconnue (non indexée).
+- **`404.html`** est servie par Vercel pour toute adresse inconnue (non indexée).
+- **`vercel.json`** règle le cache navigateur (fichiers du build gardés un an, images une semaine).
+- **Images** : chaque photo existe en AVIF (légère, redimensionnée) et en JPEG de secours,
+  dans une balise `<picture>`. Pour remplacer une photo, remplacer les deux fichiers.
 
 Pour une nouvelle page : écrire un `<title>` et une meta description uniques, c'est tout.
 

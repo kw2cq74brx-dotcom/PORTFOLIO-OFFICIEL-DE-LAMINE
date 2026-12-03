@@ -207,7 +207,7 @@ export default function seo({ site, root, pages }) {
           page === 'index'
             ? `
     <image:image>
-      <image:loc>${absolute(site.photoHero)}</image:loc>
+      <image:loc>${absolute(site.photo)}</image:loc>
     </image:image>`
             : '';
         return `  <url>
