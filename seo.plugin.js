@@ -11,6 +11,7 @@
 import { execFileSync } from 'node:child_process';
 import { existsSync, statSync } from 'node:fs';
 import { basename, resolve } from 'node:path';
+import { credentials, projects, schools, skills } from './seo.data.js';
 
 const NOT_FOUND = '404';
 
@@ -89,6 +90,8 @@ export default function seo({ site, root, pages }) {
 
   function structuredData(page, title, description) {
     const url = pageUrl(page);
+    const school = schools({ ...site, siteUrl });
+    const diplomas = credentials({ ...site, siteUrl }, school);
     const person = {
       '@type': 'Person',
       '@id': `${siteUrl}/#person`,
@@ -96,21 +99,20 @@ export default function seo({ site, root, pages }) {
       givenName: site.firstName,
       familyName: site.lastName,
       jobTitle: site.role,
-      description: 'Étudiant en BTS SIO option SLAM et développeur web full stack en devenir.',
+      description:
+        "Étudiant en BTS SIO option SLAM et développeur web full stack en devenir. Issu d'une formation en " +
+        'Électromécanique & Systèmes Automatisés, il conçoit des applications modernes, sécurisées et pensées ' +
+        "pour leurs utilisateurs, de la base de données jusqu'à l'interface.",
       url: `${siteUrl}/`,
       image: absolute(site.photo),
+      email: `mailto:${site.email}`,
+      telephone: site.phoneLink,
       address: { '@type': 'PostalAddress', addressLocality: 'Paris', addressCountry: 'FR' },
-      affiliation: { '@type': 'EducationalOrganization', name: 'My Digital School', address: 'Paris, France' },
-      knowsAbout: [
-        'Développement web full stack',
-        'JavaScript',
-        'Next.js',
-        'Prisma',
-        'Tailwind CSS',
-        'Python',
-        'Bases de données SQL',
-        'Cybersécurité',
-      ],
+      // École actuelle, puis établissements où il a obtenu ses diplômes
+      affiliation: { '@id': school.mds['@id'] },
+      alumniOf: [{ '@id': school.esebat['@id'] }, { '@id': school.lycee['@id'] }],
+      hasCredential: diplomas.map((diploma) => ({ '@id': diploma['@id'] })),
+      knowsAbout: skills,
       sameAs: [site.linkedin, githubProfile].filter(Boolean),
     };
     const website = {
@@ -139,7 +141,20 @@ export default function seo({ site, root, pages }) {
       datePublished: site.launchDate,
       dateModified: day(lastModified(page)),
     };
-    const graph = [person, website, webpage];
+    const graph = [person, ...Object.values(school), ...diplomas, website, webpage];
+
+    // Projets : sur l'accueil et sur la page Projets (dont ils sont le sujet principal)
+    if (page === 'index' || page === 'projets') {
+      const works = projects({ ...site, siteUrl }).map((work) => ({ ...work, creator: { '@id': person['@id'] } }));
+      graph.push(...works);
+      if (page === 'projets') {
+        webpage.mainEntity = {
+          '@type': 'ItemList',
+          name: 'Projets de ' + site.fullName,
+          itemListElement: works.map((work, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@id': work['@id'] } })),
+        };
+      }
+    }
     if (page !== 'index') {
       webpage.breadcrumb = { '@id': `${url}#breadcrumb` };
       graph.push({
