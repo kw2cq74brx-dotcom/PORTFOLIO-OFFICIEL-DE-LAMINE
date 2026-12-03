@@ -55,6 +55,8 @@ export default defineConfig({
   base: './',
   plugins: [htmlTemplate(site), seo({ site, root, pages: pages.map((page) => page.replace('.html', '')) }), tailwindcss(), localApi()],
   build: {
+    // Cartes de code source : erreurs lisibles dans la console (le code est déjà public sur GitHub)
+    sourcemap: true,
     rollupOptions: {
       input: Object.fromEntries(pages.map((page) => [page.replace('.html', ''), resolve(root, page)])),
     },

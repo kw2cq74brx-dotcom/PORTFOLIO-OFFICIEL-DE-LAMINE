@@ -39,6 +39,8 @@ Tout est automatique au build (`seo.plugin.js`) :
 - **`vercel.json`** règle le cache navigateur (fichiers du build gardés un an, images une semaine).
 - **Images** : chaque photo existe en AVIF (légère, redimensionnée) et en JPEG de secours,
   dans une balise `<picture>`. Pour remplacer une photo, remplacer les deux fichiers.
+  ⚠️ L'AVIF doit avoir une largeur **et** une hauteur paires, sinon Chrome l'affiche vide :
+  `sips -s format avif -s formatOptions 60 --resampleHeightWidth <h paire> <l paire> photo.jpg --out photo.avif`
 
 Pour une nouvelle page : écrire un `<title>` et une meta description uniques, c'est tout.
 

@@ -116,18 +116,18 @@
 /* =========================================================
    Page d'erreur 404 (reprend la mise en page du hero)
    ========================================================= */
-.p-404__code {
+.p-notfound__code {
   color: var(--accent);
   letter-spacing: 0.2em;
 }
-.p-404__links {
+.p-notfound__links {
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 14px;
   opacity: 0.8;
 }
-.p-404__links ul {
+.p-notfound__links ul {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;

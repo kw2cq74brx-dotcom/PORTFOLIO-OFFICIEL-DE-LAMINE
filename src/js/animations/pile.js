@@ -27,8 +27,9 @@ export function initPile() {
     const index = cards.indexOf(top) + 1;
     if (counter) counter.textContent = `${pad(index)} / ${pad(total)}`;
     if (live) live.textContent = `Formation ${index} sur ${total} : ${top.dataset.title}`;
-    // Seule la carte du dessus est lue par les lecteurs d'écran
-    cards.forEach((card) => card.setAttribute('aria-hidden', card === top ? 'false' : 'true'));
+    // Seule la carte du dessus est lue par les lecteurs d'écran et atteignable au clavier
+    // (inert plutôt qu'aria-hidden : une carte cachée peut contenir un lien, ex. certificat Claude)
+    cards.forEach((card) => (card.inert = card !== top));
   };
 
   // Relance la transition CSS depuis la position actuelle (inline) vers la place daisyUI

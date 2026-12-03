@@ -201,6 +201,10 @@
 .c-footer__meta-item a {
   width: fit-content;
 }
+/* Zone tactile d'au moins 24 px entre deux liens empilés (recommandation WCAG 2.2) */
+.c-footer__meta-item .c-slide {
+  padding-block: 5px;
+}
 .c-footer__meta-item:nth-child(1) {
   grid-column: 1 / 3;
 }
