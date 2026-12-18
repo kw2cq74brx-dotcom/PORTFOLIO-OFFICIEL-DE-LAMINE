@@ -37,8 +37,10 @@ export default {
 
   // Liens des projets
   mdsAvisUrl: 'https://mds-avis-frontend.vercel.app',
-  pythonAppUrl: '#', // À COMPLÉTER : URL de l'application Python
-  modelsMapsUrl: 'https://modelsmap-web.onrender.com',
+  fuelMapUrl: 'https://application-essence.vercel.app',
+  taverneUrl: 'https://github.com/kw2cq74brx-dotcom/TAVERNE-Tableau-de-bord-MJ', // dépôt GitHub (non déployé)
+  pyBankUrl: 'https://github.com/kw2cq74brx-dotcom/PyBank-Gueye-Baye-Lamine', // dépôt GitHub (non déployé)
+  swagHouseUrl: '#', // À COMPLÉTER : lien de la boutique
 
   // Années des formations
   yearsSio: '2025 — 2027',

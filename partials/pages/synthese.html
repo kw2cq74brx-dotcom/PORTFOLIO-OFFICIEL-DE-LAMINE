@@ -24,7 +24,7 @@
               <p class="t-sm">Réalisations</p>
               <p class="t-sm">présentées</p>
               <p class="t-sm">au total</p>
-              <p class="anton">07</p>
+              <p class="anton">15</p>
             </div>
             <div class="p-about__info-item">
               <p class="t-sm">Compétences</p>
@@ -47,11 +47,6 @@
             </h2>
           </div>
 
-          <!--
-            ⚠️ À VÉRIFIER : les cases cochées sont une proposition.
-            Ajoute ou retire la classe « is-on » selon tes réalisations réelles,
-            puis mets à jour le compteur « Réalisations » ci-dessus.
-          -->
           <div class="c-synth">
             <table class="c-synth__table js-synthesis">
               <caption class="sr-only">
@@ -70,9 +65,12 @@
                 </tr>
               </thead>
               <tbody>
+                <tr class="c-synth__group">
+                  <th scope="rowgroup" colspan="8" class="t-sm">RÉALISATIONS EN COURS DE FORMATION</th>
+                </tr>
                 <tr>
-                  <th scope="row"><span class="t-sm">FORMATION</span><a class="anton" href="projets.html">MDS AVIS</a></th>
-                  <td class="t-sm">{{ yearsSio }}</td>
+                  <th scope="row"><span class="t-sm">PROJET</span><a class="anton" href="projets.html#mds-avis">MDS AVIS</a><span class="t-sm c-synth__docs">Application web d'avis sur My Digital School — Next.js, Prisma, Tailwind CSS ; site en ligne, captures d'écran</span></th>
+                  <td class="t-sm">29/07/26 au 30/07/26</td>
                   <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
                   <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
                   <td><span class="c-synth__check is-on" role="img" aria-label="Oui"></span></td>
@@ -81,28 +79,8 @@
                   <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
                 </tr>
                 <tr>
-                  <th scope="row"><span class="t-sm">FORMATION</span><a class="anton" href="projets.html">APPLICATION PYTHON</a></th>
-                  <td class="t-sm">{{ yearsSio }}</td>
-                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
-                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
-                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
-                  <td><span class="c-synth__check is-on" role="img" aria-label="Oui"></span></td>
-                  <td><span class="c-synth__check is-on" role="img" aria-label="Oui"></span></td>
-                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
-                </tr>
-                <tr>
-                  <th scope="row"><span class="t-sm">PERSONNEL</span><a class="anton" href="projets.html">MODEL'S MAP</a></th>
-                  <td class="t-sm">20XX</td>
-                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
-                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
-                  <td><span class="c-synth__check is-on" role="img" aria-label="Oui"></span></td>
-                  <td><span class="c-synth__check is-on" role="img" aria-label="Oui"></span></td>
-                  <td><span class="c-synth__check is-on" role="img" aria-label="Oui"></span></td>
-                  <td><span class="c-synth__check is-on" role="img" aria-label="Oui"></span></td>
-                </tr>
-                <tr>
-                  <th scope="row"><span class="t-sm">FORMATION</span><a class="anton" href="index.html">PORTFOLIO</a></th>
-                  <td class="t-sm">{{ yearsSio }}</td>
+                  <th scope="row"><span class="t-sm">PROJET</span><a class="anton" href="index.html">PORTFOLIO PROFESSIONNEL</a><span class="t-sm c-synth__docs">Site multipage déployé sur Vercel, dépôt GitHub, CV en PDF</span></th>
+                  <td class="t-sm">23/10/26 au 03/12/26</td>
                   <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
                   <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
                   <td><span class="c-synth__check is-on" role="img" aria-label="Oui"></span></td>
@@ -111,7 +89,7 @@
                   <td><span class="c-synth__check is-on" role="img" aria-label="Oui"></span></td>
                 </tr>
                 <tr>
-                  <th scope="row"><span class="t-sm">FORMATION</span><a class="anton" href="veille.html">VEILLE INFORMATIQUE</a></th>
+                  <th scope="row"><span class="t-sm">ATELIER PRO</span><a class="anton" href="experiences.html#ateliers">ATELIERS DE PROFESSIONNALISATION</a><span class="t-sm c-synth__docs">Optimisation du CV, profil LinkedIn, portfolio, simulation d'entretien, recherche d'alternance</span></th>
                   <td class="t-sm">{{ yearsSio }}</td>
                   <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
                   <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
@@ -121,9 +99,52 @@
                   <td><span class="c-synth__check is-on" role="img" aria-label="Oui"></span></td>
                 </tr>
                 <tr>
-                  <th scope="row"><span class="t-sm">STAGE</span><a class="anton" href="experiences.html#stages">PRIMA FRAIS 78</a></th>
-                  <td class="t-sm">2026</td>
+                  <th scope="row"><span class="t-sm">PROJET</span><a class="anton" href="projets.html#pybank">DISTRIBUTEUR PYBANK</a><span class="t-sm c-synth__docs">Python : code PIN, dépôt et retrait, rendu de billets, historique et statistiques ; dépôt GitHub</span></th>
+                  <td class="t-sm">17/12/26 au 17/12/26</td>
                   <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check is-on" role="img" aria-label="Oui"></span></td>
+                  <td><span class="c-synth__check is-on" role="img" aria-label="Oui"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="t-sm">PROJET</span><a class="anton" href="projets.html#fuelmap">FUELMAP</a><span class="t-sm c-synth__docs">Prix des carburants — Next.js, React, TypeScript, Leaflet : carte des stations, filtres, géolocalisation ; dépôt GitHub</span></th>
+                  <td class="t-sm">07/11/26 au 08/11/26</td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check is-on" role="img" aria-label="Oui"></span></td>
+                  <td><span class="c-synth__check is-on" role="img" aria-label="Oui"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="t-sm">PROJET</span><a class="anton" href="projets.html#taverne-pnj">LA TAVERNE AUX PNJ</a><span class="t-sm c-synth__docs">Tableau de bord MJ — Node.js, Express, PostgreSQL, JWT, Next.js : API REST, authentification, gestion des PNJ ; dépôt GitHub</span></th>
+                  <td class="t-sm">20/10/26 au 17/11/26</td>
+                  <td><span class="c-synth__check is-on" role="img" aria-label="Oui"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check is-on" role="img" aria-label="Oui"></span></td>
+                  <td><span class="c-synth__check is-on" role="img" aria-label="Oui"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="t-sm">PROJET PERSONNEL</span><a class="anton" href="projets.html#swag-house">SWAG HOUSE</a><span class="t-sm c-synth__docs">Boutique Shopify, thème personnalisé : catalogue, collections, vente sur Instagram et TikTok</span></th>
+                  <td class="t-sm">10/11/26 au 18/12/26</td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check is-on" role="img" aria-label="Oui"></span></td>
+                  <td><span class="c-synth__check is-on" role="img" aria-label="Oui"></span></td>
+                  <td><span class="c-synth__check is-on" role="img" aria-label="Oui"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                </tr>
+                <tr class="c-synth__group">
+                  <th scope="rowgroup" colspan="8" class="t-sm">RÉALISATIONS EN MILIEU PROFESSIONNEL — PREMIÈRE ANNÉE</th>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="t-sm">STAGE 1RE ANNÉE</span><a class="anton" href="experiences.html#stages">PRIMA FRAIS 78 — PATRIMOINE INFORMATIQUE</a><span class="t-sm c-synth__docs">Gestion du patrimoine informatique : recensement et suivi des ressources informatiques</span></th>
+                  <td class="t-sm">25/05/26 au 25/07/26</td>
+                  <td><span class="c-synth__check is-on" role="img" aria-label="Oui"></span></td>
                   <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
                   <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
                   <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
@@ -131,11 +152,74 @@
                   <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
                 </tr>
                 <tr>
-                  <th scope="row"><span class="t-sm">ATELIER PRO</span><a class="anton" href="experiences.html#ateliers">ATELIERS DE PROFESSIONNALISATION</a></th>
-                  <td class="t-sm">{{ yearsSio }}</td>
+                  <th scope="row"><span class="t-sm">STAGE 1RE ANNÉE</span><a class="anton" href="experiences.html#stages">PRIMA FRAIS 78 — ASSISTANCE</a><span class="t-sm c-synth__docs">Assistance et résolution de problèmes informatiques : dépannage et support aux utilisateurs</span></th>
+                  <td class="t-sm">25/05/26 au 25/07/26</td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check is-on" role="img" aria-label="Oui"></span></td>
                   <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
                   <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
                   <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="t-sm">STAGE 1RE ANNÉE</span><a class="anton" href="experiences.html#stages">PRIMA FRAIS 78 — LOGICIEL TOGETZER</a><span class="t-sm c-synth__docs">Gestion du logiciel Togetzer : administration du logiciel et accompagnement des utilisateurs</span></th>
+                  <td class="t-sm">25/05/26 au 25/07/26</td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check is-on" role="img" aria-label="Oui"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="t-sm">STAGE 1RE ANNÉE</span><a class="anton" href="experiences.html#stages">PRIMA FRAIS 78 — COMMUNICATION VISUELLE</a><span class="t-sm c-synth__docs">Communication visuelle : réalisation de supports visuels pour l'entreprise</span></th>
+                  <td class="t-sm">25/05/26 au 25/07/26</td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check is-on" role="img" aria-label="Oui"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                </tr>
+                <tr class="c-synth__group">
+                  <th scope="rowgroup" colspan="8" class="t-sm">RÉALISATIONS EN MILIEU PROFESSIONNEL — SECONDE ANNÉE</th>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="t-sm">STAGE 2E ANNÉE</span><a class="anton" href="experiences.html#stage-2e-annee">PRIMA FRAIS 78 — PATRIMOINE INFORMATIQUE</a><span class="t-sm c-synth__docs">Gestion du patrimoine informatique : recensement et suivi des ressources informatiques</span></th>
+                  <td class="t-sm">12/10/26 au 25/12/26</td>
+                  <td><span class="c-synth__check is-on" role="img" aria-label="Oui"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="t-sm">STAGE 2E ANNÉE</span><a class="anton" href="experiences.html#stage-2e-annee">PRIMA FRAIS 78 — ASSISTANCE</a><span class="t-sm c-synth__docs">Assistance et résolution de problèmes informatiques : dépannage et support aux utilisateurs</span></th>
+                  <td class="t-sm">12/10/26 au 25/12/26</td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check is-on" role="img" aria-label="Oui"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="t-sm">STAGE 2E ANNÉE</span><a class="anton" href="experiences.html#stage-2e-annee">PRIMA FRAIS 78 — LOGICIEL TOGETZER</a><span class="t-sm c-synth__docs">Gestion du logiciel Togetzer : administration du logiciel et accompagnement des utilisateurs</span></th>
+                  <td class="t-sm">12/10/26 au 25/12/26</td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check is-on" role="img" aria-label="Oui"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="t-sm">STAGE 2E ANNÉE</span><a class="anton" href="experiences.html#stage-2e-annee">PRIMA FRAIS 78 — COMMUNICATION VISUELLE</a><span class="t-sm c-synth__docs">Communication visuelle : réalisation de supports visuels pour l'entreprise</span></th>
+                  <td class="t-sm">12/10/26 au 25/12/26</td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
+                  <td><span class="c-synth__check is-on" role="img" aria-label="Oui"></span></td>
                   <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
                   <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
                   <td><span class="c-synth__check" role="img" aria-label="Non"></span></td>
@@ -147,5 +231,19 @@
             <span class="c-synth__check is-on" aria-hidden="true"></span> COMPÉTENCE MOBILISÉE
             <span class="c-synth__check" aria-hidden="true"></span> NON MOBILISÉE
           </p>
+
+          <div class="c-actions c-synth__download">
+            <a class="c-cta c-cta--down anton" href="docs/tableau-de-synthese-gueye-baye-lamine.pdf" download>
+              <span class="text-wrapper">
+                <span class="c-cta__label c-cta__label--default">TÉLÉCHARGER LE TABLEAU (PDF)</span>
+                <span class="c-cta__label c-cta__label--clone" aria-hidden="true">TÉLÉCHARGER LE TABLEAU (PDF)</span>
+              </span>
+              <span class="c-cta__rule"></span>
+              <span class="text-wrapper">
+                <span class="c-cta__icon c-cta__icon--default"></span>
+                <span class="c-cta__icon c-cta__icon--clone"></span>
+              </span>
+            </a>
+          </div>
         </div>
       </section>

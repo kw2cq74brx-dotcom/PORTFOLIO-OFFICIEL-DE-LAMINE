@@ -1257,6 +1257,19 @@ a.p-about__services-item:hover {
   color: var(--text);
   opacity: 0.55;
 }
+/* Lien de téléchargement de la convention de stage (PDF) */
+.p-xp-step__doc {
+  align-self: flex-start;
+  margin-top: auto;
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  transition: color 0.25s ease;
+}
+.p-xp-step__doc:hover,
+.p-xp-step__doc:focus-visible {
+  color: var(--accent);
+}
 
 /* Panneau des tags */
 .p-xp-step__panel {
@@ -1916,6 +1929,19 @@ a.p-about__services-item:hover {
 /* Page projets : un peu d'air sous l'en-tête et avant le pied de page */
 .p-ab-steps--projects {
   padding-bottom: 220px;
+}
+/* 5 projets : 3 cartes sur la première ligne, 2 centrées sur la seconde */
+@media (min-width: 768px) {
+  .p-ab-steps--projects .p-ab-steps__list {
+    row-gap: 120px;
+  }
+  .p-ab-steps--projects .p-ab-steps__item:nth-child(4) {
+    transform: translate(50%, 6%) rotate(2deg);
+  }
+  .p-ab-steps--projects .p-ab-steps__item:nth-child(5) {
+    transform: translate(44%, -2%) rotate(-3deg);
+    z-index: 2;
+  }
 }
 
 /* ---------- Appel à l'action ---------- */

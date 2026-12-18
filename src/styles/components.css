@@ -369,6 +369,32 @@ a.c-card:hover .c-card__info p:first-child {
   width: fit-content;
   font-size: clamp(1.125rem, 1rem + 0.5vw, 1.5rem);
 }
+/* Réalisation sans page dédiée : même taille que les liens */
+.c-synth__table tbody th .c-synth__name {
+  margin-bottom: 0;
+  font-size: clamp(1.125rem, 1rem + 0.5vw, 1.5rem);
+}
+/* Documents et productions associés */
+.c-synth__table tbody th .c-synth__docs {
+  max-width: 42ch;
+  margin: 8px 0 0;
+  opacity: 0.65;
+  line-height: 1.35;
+}
+/* Intertitre : en cours de formation, puis en milieu professionnel (1re et 2e année) */
+.c-synth__table tbody .c-synth__group th {
+  padding: 28px 0 12px;
+  color: var(--accent);
+  letter-spacing: 0.08em;
+  text-align: left;
+}
+.c-synth__table tbody tr.c-synth__group:hover {
+  background: none;
+  color: inherit;
+}
+.c-synth__download {
+  margin-top: 32px;
+}
 .c-synth__table tbody tr {
   transition:
     background-color 0.3s ease,

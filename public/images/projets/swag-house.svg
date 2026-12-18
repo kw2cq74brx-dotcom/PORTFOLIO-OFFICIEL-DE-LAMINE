@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#05070d"/>
+  <g stroke="#dcecff" stroke-opacity=".1"><path d="M0 200H1600M0 400H1600M0 600H1600M0 800H1600M400 0V1000M800 0V1000M1200 0V1000"/></g>
+  <text x="80" y="300" font-family="Anton, Impact, sans-serif" font-size="170" fill="#dcecff">SWAG HOUSE</text>
+  <text x="84" y="390" font-family="'Courier New', monospace" font-size="40" fill="#7fe7ff">Boutique Shopify</text>
+  <text x="80" y="520" font-family="'Courier New', monospace" font-size="38" fill="#dcecff" opacity=".75">catalogue · collections</text><text x="80" y="590" font-family="'Courier New', monospace" font-size="38" fill="#dcecff" opacity=".75">vente sur Instagram et TikTok</text>
+  <text x="80" y="920" font-family="'Courier New', monospace" font-size="30" fill="#dcecff" opacity=".4">Capture d'écran à venir</text>
+</svg>
