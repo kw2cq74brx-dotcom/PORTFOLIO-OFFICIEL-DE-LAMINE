@@ -2636,3 +2636,82 @@ a.p-about__services-item:hover {
 .p-prog.is-static .p-prog__dots {
   display: none;
 }
+
+/* =========================================================
+   Mobile : espaces resserrés entre les sections
+   Sur petit écran, la marge du bas d'une section et celle du haut de la suivante
+   s'additionnaient (jusqu'à 350 px de vide) : on les réduit de moitié environ.
+   ========================================================= */
+@media (max-width: 767px) {
+  /* Bas des sections */
+  .p-about__wrapper,
+  .p-projects__wrapper,
+  .p-section__wrapper {
+    padding-bottom: 64px;
+  }
+  .p-about__wrapper {
+    padding-top: 48px;
+  }
+  .p-ab-steps {
+    padding-bottom: 80px;
+  }
+  .p-ab-steps--projects {
+    padding-bottom: 96px;
+  }
+  .p-ab-steps__head {
+    margin-bottom: 48px;
+  }
+  .p-ab-cycle {
+    padding-block: 64px;
+  }
+  .p-ab-cta__contain {
+    padding-block: 72px 88px;
+  }
+  .p-stair {
+    padding-bottom: 80px;
+  }
+  .p-next__wrapper {
+    padding-top: 64px;
+    padding-bottom: 88px;
+  }
+  .p-depth__stage,
+  .p-reads__stage {
+    padding-block: 48px 64px;
+  }
+  .p-xp {
+    padding-bottom: 64px;
+  }
+  .p-ct {
+    padding-bottom: 72px;
+  }
+  .p-ct__socials {
+    margin-top: 72px;
+  }
+
+  /* Haut des pages : assez pour passer sous le menu, sans plus */
+  .p-head__wrapper {
+    padding-top: calc(var(--header-top) + 88px);
+    padding-bottom: 56px;
+  }
+  .p-xp {
+    padding-top: calc(var(--header-top) + 88px);
+  }
+  .p-ct__hero {
+    padding-top: calc(var(--header-top) + 96px);
+    padding-bottom: 56px;
+  }
+
+  /* Accueil : les pages s'enchaînent en sections, le menu ne les recouvre pas au départ */
+  [data-section] .p-head__wrapper,
+  [data-section] .p-xp,
+  [data-section] .p-ct__hero {
+    padding-top: 72px;
+  }
+  /* En-têtes plein écran (À propos, Projets) : à leur taille réelle dans l'accueil */
+  [data-section] .p-head--center .p-head__wrapper,
+  [data-section] .p-ab-hero__contain {
+    min-height: auto;
+    padding-top: 72px;
+    padding-bottom: 56px;
+  }
+}
